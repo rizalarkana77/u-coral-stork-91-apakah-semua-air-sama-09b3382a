@@ -1,8 +1,8 @@
 # Apakah semua air sama?
 
-![make.fun](https://make.fun/badge/u-coral-stork-91-apakah-semua-air-sama-09b3382a.svg)
-![rank](https://make.fun/badge/u-coral-stork-91-apakah-semua-air-sama-09b3382a/rizalarkana77/u-coral-stork-91-apakah-semua-air-sama-09b3382a/rank.svg)
-![reward](https://make.fun/badge/u-coral-stork-91-apakah-semua-air-sama-09b3382a/rizalarkana77/u-coral-stork-91-apakah-semua-air-sama-09b3382a/reward.svg)
+[![make.fun](https://make.fun/badge/u-coral-stork-91-apakah-semua-air-sama-09b3382a.svg)](https://make.fun/bounty/u-coral-stork-91-apakah-semua-air-sama-09b3382a)
+[![rank](https://make.fun/badge/u-coral-stork-91-apakah-semua-air-sama-09b3382a/rizalarkana77/u-coral-stork-91-apakah-semua-air-sama-09b3382a/rank.svg)](https://make.fun/bounty/u-coral-stork-91-apakah-semua-air-sama-09b3382a)
+[![reward](https://make.fun/badge/u-coral-stork-91-apakah-semua-air-sama-09b3382a/rizalarkana77/u-coral-stork-91-apakah-semua-air-sama-09b3382a/reward.svg)](https://make.fun/bounty/u-coral-stork-91-apakah-semua-air-sama-09b3382a)
 
 Entry untuk kompetisi "Apakah semua air sama?" di make.fun: jawab dalam satu baris, apakah semua air sama, dan kenapa.
 
